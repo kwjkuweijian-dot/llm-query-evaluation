@@ -1,0 +1,54 @@
+name: llm-sql-evaluation
+
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?set it in .env}
+    ports: ["127.0.0.1:3307:3306"]
+    working_dir: /repo
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./schema:/repo/schema:ro
+      - ./data:/repo/data:ro
+      - ./control:/repo/control:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      retries: 30
+
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set it in .env}
+      POSTGRES_DB: academic_marks_db
+    ports: ["127.0.0.1:5433:5432"]
+    working_dir: /repo
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./schema:/repo/schema:ro
+      - ./data:/repo/data:ro
+      - ./control:/repo/control:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d academic_marks_db"]
+      interval: 5s
+      retries: 30
+
+  mongodb:
+    image: mongo:8.0
+    ports: ["127.0.0.1:27018:27017"]
+    working_dir: /repo
+    volumes:
+      - mongo_data:/data/db
+      - ./schema:/repo/schema:ro
+      - ./data:/repo/data:ro
+      - ./control:/repo/control:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mongosh --quiet --eval 'db.runCommand({ ping: 1 }).ok'"]
+      interval: 5s
+      retries: 30
+
+volumes:
+  mysql_data:
+  postgres_data:
+  mongo_data:
