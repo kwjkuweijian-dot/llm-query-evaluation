@@ -1,4 +1,4 @@
-name: llm-sql-evaluation
+name: llm-query-evaluation
 
 services:
   mysql:

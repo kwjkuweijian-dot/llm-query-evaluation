@@ -1,5 +1,6 @@
 -- 1. DATABASE SETUP
 SET FOREIGN_KEY_CHECKS = 0;
+DROP DATABASE IF EXISTS academic_marks_db;
 CREATE DATABASE IF NOT EXISTS academic_marks_db;
 USE academic_marks_db;
 
