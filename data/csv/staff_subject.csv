@@ -1,0 +1,501 @@
+subject_id,user_id,role
+1,3,Lecturer
+1,19,Subject Committee
+1,30,Lecturer
+1,41,Lecturer
+1,52,Lecturer
+2,10,Lecturer
+2,26,Subject Committee
+2,37,Lecturer
+2,48,Lecturer
+2,59,Lecturer
+3,6,Lecturer
+3,17,Lecturer
+3,33,Subject Committee
+3,44,Lecturer
+3,55,Lecturer
+4,2,Lecturer
+4,13,Lecturer
+4,24,Lecturer
+4,40,Subject Committee
+4,51,Lecturer
+5,9,Lecturer
+5,20,Lecturer
+5,31,Lecturer
+5,47,Subject Committee
+5,58,Lecturer
+6,5,Lecturer
+6,16,Lecturer
+6,27,Lecturer
+6,38,Lecturer
+6,54,Subject Committee
+7,1,Subject Committee
+7,12,Lecturer
+7,23,Lecturer
+7,34,Lecturer
+7,45,Lecturer
+8,8,Subject Committee
+8,19,Lecturer
+8,30,Lecturer
+8,41,Lecturer
+8,52,Lecturer
+9,15,Subject Committee
+9,26,Lecturer
+9,37,Lecturer
+9,48,Lecturer
+9,59,Lecturer
+10,6,Lecturer
+10,22,Subject Committee
+10,33,Lecturer
+10,44,Lecturer
+10,55,Lecturer
+11,2,Lecturer
+11,13,Lecturer
+11,29,Subject Committee
+11,40,Lecturer
+11,51,Lecturer
+12,9,Lecturer
+12,20,Lecturer
+12,36,Subject Committee
+12,47,Lecturer
+12,58,Lecturer
+13,5,Lecturer
+13,16,Lecturer
+13,27,Lecturer
+13,43,Subject Committee
+13,54,Lecturer
+14,1,Lecturer
+14,12,Lecturer
+14,23,Lecturer
+14,34,Lecturer
+14,50,Subject Committee
+15,8,Lecturer
+15,19,Lecturer
+15,30,Lecturer
+15,41,Lecturer
+15,57,Subject Committee
+16,4,Subject Committee
+16,15,Lecturer
+16,26,Lecturer
+16,37,Lecturer
+16,48,Lecturer
+17,11,Subject Committee
+17,22,Lecturer
+17,33,Lecturer
+17,44,Lecturer
+17,55,Lecturer
+18,2,Lecturer
+18,18,Subject Committee
+18,29,Lecturer
+18,40,Lecturer
+18,51,Lecturer
+19,9,Lecturer
+19,25,Subject Committee
+19,36,Lecturer
+19,47,Lecturer
+19,58,Lecturer
+20,5,Lecturer
+20,16,Lecturer
+20,32,Subject Committee
+20,43,Lecturer
+20,54,Lecturer
+21,1,Lecturer
+21,12,Lecturer
+21,23,Lecturer
+21,39,Subject Committee
+21,50,Lecturer
+22,8,Lecturer
+22,19,Lecturer
+22,30,Lecturer
+22,46,Subject Committee
+22,57,Lecturer
+23,4,Lecturer
+23,15,Lecturer
+23,26,Lecturer
+23,37,Lecturer
+23,53,Subject Committee
+24,11,Lecturer
+24,22,Lecturer
+24,33,Lecturer
+24,44,Lecturer
+24,60,Subject Committee
+25,7,Subject Committee
+25,18,Lecturer
+25,29,Lecturer
+25,40,Lecturer
+25,51,Lecturer
+26,14,Subject Committee
+26,25,Lecturer
+26,36,Lecturer
+26,47,Lecturer
+26,58,Lecturer
+27,5,Lecturer
+27,21,Subject Committee
+27,32,Lecturer
+27,43,Lecturer
+27,54,Lecturer
+28,1,Lecturer
+28,12,Lecturer
+28,28,Subject Committee
+28,39,Lecturer
+28,50,Lecturer
+29,8,Lecturer
+29,19,Lecturer
+29,35,Subject Committee
+29,46,Lecturer
+29,57,Lecturer
+30,4,Lecturer
+30,15,Lecturer
+30,26,Lecturer
+30,42,Subject Committee
+30,53,Lecturer
+31,11,Lecturer
+31,22,Lecturer
+31,33,Lecturer
+31,49,Subject Committee
+31,60,Lecturer
+32,7,Lecturer
+32,18,Lecturer
+32,29,Lecturer
+32,40,Lecturer
+32,56,Subject Committee
+33,3,Subject Committee
+33,14,Lecturer
+33,25,Lecturer
+33,36,Lecturer
+33,47,Lecturer
+34,10,Subject Committee
+34,21,Lecturer
+34,32,Lecturer
+34,43,Lecturer
+34,54,Lecturer
+35,1,Lecturer
+35,17,Subject Committee
+35,28,Lecturer
+35,39,Lecturer
+35,50,Lecturer
+36,8,Lecturer
+36,24,Subject Committee
+36,35,Lecturer
+36,46,Lecturer
+36,57,Lecturer
+37,4,Lecturer
+37,15,Lecturer
+37,31,Subject Committee
+37,42,Lecturer
+37,53,Lecturer
+38,11,Lecturer
+38,22,Lecturer
+38,38,Subject Committee
+38,49,Lecturer
+38,60,Lecturer
+39,7,Lecturer
+39,18,Lecturer
+39,29,Lecturer
+39,45,Subject Committee
+39,56,Lecturer
+40,3,Lecturer
+40,14,Lecturer
+40,25,Lecturer
+40,36,Lecturer
+40,52,Subject Committee
+41,10,Lecturer
+41,21,Lecturer
+41,32,Lecturer
+41,43,Lecturer
+41,59,Subject Committee
+42,6,Subject Committee
+42,17,Lecturer
+42,28,Lecturer
+42,39,Lecturer
+42,50,Lecturer
+43,13,Subject Committee
+43,24,Lecturer
+43,35,Lecturer
+43,46,Lecturer
+43,57,Lecturer
+44,4,Lecturer
+44,20,Subject Committee
+44,31,Lecturer
+44,42,Lecturer
+44,53,Lecturer
+45,11,Lecturer
+45,27,Subject Committee
+45,38,Lecturer
+45,49,Lecturer
+45,60,Lecturer
+46,7,Lecturer
+46,18,Lecturer
+46,34,Subject Committee
+46,45,Lecturer
+46,56,Lecturer
+47,3,Lecturer
+47,14,Lecturer
+47,25,Lecturer
+47,41,Subject Committee
+47,52,Lecturer
+48,10,Lecturer
+48,21,Lecturer
+48,32,Lecturer
+48,48,Subject Committee
+48,59,Lecturer
+49,6,Lecturer
+49,17,Lecturer
+49,28,Lecturer
+49,39,Lecturer
+49,55,Subject Committee
+50,2,Subject Committee
+50,13,Lecturer
+50,24,Lecturer
+50,35,Lecturer
+50,46,Lecturer
+51,9,Subject Committee
+51,20,Lecturer
+51,31,Lecturer
+51,42,Lecturer
+51,53,Lecturer
+52,16,Subject Committee
+52,27,Lecturer
+52,38,Lecturer
+52,49,Lecturer
+52,60,Lecturer
+53,7,Lecturer
+53,23,Subject Committee
+53,34,Lecturer
+53,45,Lecturer
+53,56,Lecturer
+54,3,Lecturer
+54,14,Lecturer
+54,30,Subject Committee
+54,41,Lecturer
+54,52,Lecturer
+55,10,Lecturer
+55,21,Lecturer
+55,37,Subject Committee
+55,48,Lecturer
+55,59,Lecturer
+56,6,Lecturer
+56,17,Lecturer
+56,28,Lecturer
+56,44,Subject Committee
+56,55,Lecturer
+57,2,Lecturer
+57,13,Lecturer
+57,24,Lecturer
+57,35,Lecturer
+57,51,Subject Committee
+58,9,Lecturer
+58,20,Lecturer
+58,31,Lecturer
+58,42,Lecturer
+58,58,Subject Committee
+59,5,Subject Committee
+59,16,Lecturer
+59,27,Lecturer
+59,38,Lecturer
+59,49,Lecturer
+60,12,Subject Committee
+60,23,Lecturer
+60,34,Lecturer
+60,45,Lecturer
+60,56,Lecturer
+61,3,Lecturer
+61,19,Subject Committee
+61,30,Lecturer
+61,41,Lecturer
+61,52,Lecturer
+62,10,Lecturer
+62,26,Subject Committee
+62,37,Lecturer
+62,48,Lecturer
+62,59,Lecturer
+63,6,Lecturer
+63,17,Lecturer
+63,33,Subject Committee
+63,44,Lecturer
+63,55,Lecturer
+64,2,Lecturer
+64,13,Lecturer
+64,24,Lecturer
+64,40,Subject Committee
+64,51,Lecturer
+65,9,Lecturer
+65,20,Lecturer
+65,31,Lecturer
+65,47,Subject Committee
+65,58,Lecturer
+66,5,Lecturer
+66,16,Lecturer
+66,27,Lecturer
+66,38,Lecturer
+66,54,Subject Committee
+67,1,Subject Committee
+67,12,Lecturer
+67,23,Lecturer
+67,34,Lecturer
+67,45,Lecturer
+68,8,Subject Committee
+68,19,Lecturer
+68,30,Lecturer
+68,41,Lecturer
+68,52,Lecturer
+69,15,Subject Committee
+69,26,Lecturer
+69,37,Lecturer
+69,48,Lecturer
+69,59,Lecturer
+70,6,Lecturer
+70,22,Subject Committee
+70,33,Lecturer
+70,44,Lecturer
+70,55,Lecturer
+71,2,Lecturer
+71,13,Lecturer
+71,29,Subject Committee
+71,40,Lecturer
+71,51,Lecturer
+72,9,Lecturer
+72,20,Lecturer
+72,36,Subject Committee
+72,47,Lecturer
+72,58,Lecturer
+73,5,Lecturer
+73,16,Lecturer
+73,27,Lecturer
+73,43,Subject Committee
+73,54,Lecturer
+74,1,Lecturer
+74,12,Lecturer
+74,23,Lecturer
+74,34,Lecturer
+74,50,Subject Committee
+75,8,Lecturer
+75,19,Lecturer
+75,30,Lecturer
+75,41,Lecturer
+75,57,Subject Committee
+76,4,Subject Committee
+76,15,Lecturer
+76,26,Lecturer
+76,37,Lecturer
+76,48,Lecturer
+77,11,Subject Committee
+77,22,Lecturer
+77,33,Lecturer
+77,44,Lecturer
+77,55,Lecturer
+78,2,Lecturer
+78,18,Subject Committee
+78,29,Lecturer
+78,40,Lecturer
+78,51,Lecturer
+79,9,Lecturer
+79,25,Subject Committee
+79,36,Lecturer
+79,47,Lecturer
+79,58,Lecturer
+80,5,Lecturer
+80,16,Lecturer
+80,32,Subject Committee
+80,43,Lecturer
+80,54,Lecturer
+81,1,Lecturer
+81,12,Lecturer
+81,23,Lecturer
+81,39,Subject Committee
+81,50,Lecturer
+82,8,Lecturer
+82,19,Lecturer
+82,30,Lecturer
+82,46,Subject Committee
+82,57,Lecturer
+83,4,Lecturer
+83,15,Lecturer
+83,26,Lecturer
+83,37,Lecturer
+83,53,Subject Committee
+84,11,Lecturer
+84,22,Lecturer
+84,33,Lecturer
+84,44,Lecturer
+84,60,Subject Committee
+85,7,Subject Committee
+85,18,Lecturer
+85,29,Lecturer
+85,40,Lecturer
+85,51,Lecturer
+86,14,Subject Committee
+86,25,Lecturer
+86,36,Lecturer
+86,47,Lecturer
+86,58,Lecturer
+87,5,Lecturer
+87,21,Subject Committee
+87,32,Lecturer
+87,43,Lecturer
+87,54,Lecturer
+88,1,Lecturer
+88,12,Lecturer
+88,28,Subject Committee
+88,39,Lecturer
+88,50,Lecturer
+89,8,Lecturer
+89,19,Lecturer
+89,35,Subject Committee
+89,46,Lecturer
+89,57,Lecturer
+90,4,Lecturer
+90,15,Lecturer
+90,26,Lecturer
+90,42,Subject Committee
+90,53,Lecturer
+91,11,Lecturer
+91,22,Lecturer
+91,33,Lecturer
+91,49,Subject Committee
+91,60,Lecturer
+92,7,Lecturer
+92,18,Lecturer
+92,29,Lecturer
+92,40,Lecturer
+92,56,Subject Committee
+93,3,Subject Committee
+93,14,Lecturer
+93,25,Lecturer
+93,36,Lecturer
+93,47,Lecturer
+94,10,Subject Committee
+94,21,Lecturer
+94,32,Lecturer
+94,43,Lecturer
+94,54,Lecturer
+95,1,Lecturer
+95,17,Subject Committee
+95,28,Lecturer
+95,39,Lecturer
+95,50,Lecturer
+96,8,Lecturer
+96,24,Subject Committee
+96,35,Lecturer
+96,46,Lecturer
+96,57,Lecturer
+97,4,Lecturer
+97,15,Lecturer
+97,31,Subject Committee
+97,42,Lecturer
+97,53,Lecturer
+98,11,Lecturer
+98,22,Lecturer
+98,38,Subject Committee
+98,49,Lecturer
+98,60,Lecturer
+99,7,Lecturer
+99,18,Lecturer
+99,29,Lecturer
+99,45,Subject Committee
+99,56,Lecturer
+100,3,Lecturer
+100,14,Lecturer
+100,25,Lecturer
+100,36,Lecturer
+100,52,Subject Committee
