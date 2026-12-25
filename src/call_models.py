@@ -68,7 +68,7 @@ def build_prompt(question, database):
     )
 
 
-# ---------- 3. Call one model ----------
+# Calls 1 model through OpenRouter and returns the JSON response. Raises RuntimeError on failure.
 
 def ask(model, prompt, key):
     body = {
@@ -91,7 +91,7 @@ def ask(model, prompt, key):
     return data
 
 
-# ---------- 4. Save the answer and what it cost ----------
+# Save Output and cost. Log cost to prevent overspending. Return the total spent so far.
 
 def money_spent():
     if not LOG.is_file():
@@ -113,7 +113,7 @@ def open_log():
     return f, writer
 
 
-# ---------- 5. Go through every question, database and model ----------
+# Go through every question, database, model
 
 def pick(text, allowed, what):
     """Turn "E5,E1" into a list, or use everything when nothing was given."""
