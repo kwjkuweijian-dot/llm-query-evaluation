@@ -31,7 +31,7 @@ from check_answers import (OUTPUT as ACCURACY, READ_ONLY_USER, REPO, TIMEOUT_SEC
                            MongoDB, MySQL, NeedsPerson, PostgreSQL, QueryError, QueryTimeout,
                            extract_query, find_control)
 
-# ---------- 1. Settings ----------
+# Settings 
 
 TIMES = 5  # how often each query is timed
 OUTPUT = REPO / "results" / "metrics" / "timings.csv"
@@ -40,7 +40,7 @@ COLUMNS = KEY + ["median_seconds", "times_faster_than_slow", "times_faster_than_
                  "note"] + [f"time_{n}" for n in range(1, TIMES + 1)]
 
 
-# ---------- 2. Time one query on each database ----------
+# Time one query on each database
 
 def time_mysql(database, query):
     con = database.connect(READ_ONLY_USER, database.password)
@@ -96,7 +96,7 @@ RUNNERS = {"mysql": (MySQL, time_mysql), "postgresql": (PostgreSQL, time_postgre
            "mongodb": (MongoDB, time_mongodb)}
 
 
-# ---------- 3. Decide what to time ----------
+# Decide what to time
 
 def correct_answers(folder):
     """Returns {(question, database): [(model, run), ...]}"""
@@ -136,7 +136,7 @@ def queries_for(question, database, folder, answers):
     return queries
 
 
-# ---------- 4. Time one question on one database ----------
+# Time one question on one database
 
 def time_group(database_name, database, queries):
     """Returns {(name, run): (list of seconds, note)}"""
@@ -160,7 +160,7 @@ def time_group(database_name, database, queries):
     return {key: ([] if key in notes else times[key], notes.get(key, "")) for key in times}
 
 
-# ---------- 5. Save, and go through everything ----------
+# Save, and go through everything
 
 def load_results():
     if not OUTPUT.is_file():
