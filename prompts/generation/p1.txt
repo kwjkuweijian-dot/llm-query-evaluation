@@ -1,0 +1,1 @@
+Show all students enrolled in the database, including their student ID, full name, and intake programme.

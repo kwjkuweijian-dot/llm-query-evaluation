@@ -1,0 +1,1 @@
+Show each subject's code, subject name, and the total number of enrolments, ordered from highest to lowest. Count enrolments of every status, and include subjects with no enrolments.

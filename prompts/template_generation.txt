@@ -1,0 +1,8 @@
+You are a database expert. Write one {database} query that answers the request.
+Use only the schema below. Return only the query, with no explanation.
+
+Schema:
+{schema}
+
+Request:
+{prompt}

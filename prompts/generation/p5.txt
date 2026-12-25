@@ -1,0 +1,1 @@
+Show each subject name, coursework name, CLO code, and the total number of criteria mapped to each CLO. Only display CLOs that are linked to at least two criteria.

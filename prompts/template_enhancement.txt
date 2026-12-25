@@ -1,0 +1,9 @@
+You are a database expert. Rewrite this {database} query to run faster.
+It must return exactly the same results. Do not change the schema or add indexes.
+Return only the query, with no explanation.
+
+Schema:
+{schema}
+
+Query:
+{prompt}

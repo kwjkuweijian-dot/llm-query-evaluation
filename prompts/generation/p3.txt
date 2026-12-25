@@ -1,0 +1,1 @@
+Show the student ID, student name, subject code, subject name, term, and academic year for all student enrollments.
