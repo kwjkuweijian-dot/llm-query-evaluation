@@ -1,0 +1,12 @@
+SELECT s.subject_code,
+       (SELECT COUNT(*)
+        FROM student_subject e
+        WHERE e.subject_id = s.subject_id) AS enrolments,
+       (SELECT COUNT(*)
+        FROM staff_subject st
+        WHERE st.subject_id = s.subject_id) AS staff,
+       (SELECT COUNT(*)
+        FROM assessment a
+        JOIN criteria c ON c.assessment_id = a.assessment_id
+        WHERE a.subject_id = s.subject_id) AS criteria
+FROM subject s;

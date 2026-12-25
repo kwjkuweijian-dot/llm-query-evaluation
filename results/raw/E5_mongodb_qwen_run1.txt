@@ -1,0 +1,15 @@
+```javascript
+db.student_mark.aggregate([
+  { $group: { _id: "$student_subject_id", total: { $sum: "$mark" } } },
+  { $lookup: { from: "student_subject", localField: "_id", foreignField: "student_subject_id", as: "ss" } },
+  { $unwind: "$ss" },
+  { $group: { _id: "$ss.subject_id", totals: { $push: { student_subject_id: "$_id", total: "$total" } } } },
+  { $project: { totals: 1} },
+  { $unwind: "$totals" },
+  { $project: {
+      _id: 0, subject_id: "$_id", student_subject_id: "$totals.student_subject_id", total: "$totals.total",
+      position: { $add: [1, { $size: { $filter: {
+        input: "$totals", as: "o", cond: { $gt: ["$$o.total", "$totals.total"] } } } }] }
+  } }
+])
+```

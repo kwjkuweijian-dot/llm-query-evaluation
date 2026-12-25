@@ -1,0 +1,15 @@
+```sql
+SELECT 
+    s.student_id,
+    s.full_name,
+    sub.subject_code,
+    sub.subject_name,
+    ss.term,
+    ss.year
+FROM 
+    student_subject ss
+JOIN 
+    student s ON ss.student_id = s.id
+JOIN 
+    subject sub ON ss.subject_id = sub.subject_id;
+```

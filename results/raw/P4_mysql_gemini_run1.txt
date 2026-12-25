@@ -1,0 +1,10 @@
+```sql
+SELECT
+    s.subject_code,
+    s.subject_name,
+    COUNT(ss.student_subject_id) AS total_enrolments
+FROM subject s
+LEFT JOIN student_subject ss ON s.subject_id = ss.subject_id
+GROUP BY s.subject_id, s.subject_code, s.subject_name
+ORDER BY total_enrolments DESC;
+```

@@ -1,0 +1,10 @@
+SELECT
+    s.subject_name,
+    cw.coursework_name,
+    COUNT(ca.assessment_id) AS total_assessments
+FROM subject s
+JOIN coursework cw ON cw.subject_id = s.subject_id
+JOIN coursework_assessment ca ON ca.coursework_id = cw.coursework_id
+GROUP BY s.subject_id, s.subject_name, cw.coursework_id, cw.coursework_name
+HAVING COUNT(ca.assessment_id) > 1
+ORDER BY s.subject_name ASC, cw.coursework_name ASC;

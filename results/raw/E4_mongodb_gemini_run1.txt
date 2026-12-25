@@ -1,0 +1,35 @@
+db.subject.aggregate([
+  {
+    $project: {
+      subject_code: 1,
+      staff: { $size: { $setUnion: ["$staff.user_id", []] } },
+      criteria: {
+        $size: {
+          $reduce: {
+            input: "$assessments.criteria.criteria_id",
+            initialValue: [],
+            in: { $setUnion: ["$$value", "$$this"] }
+          }
+        }
+      }
+    }
+  },
+  {
+    $lookup: {
+      from: "student_subject",
+      localField: "_id",
+      foreignField: "subject_id",
+      pipeline: [{ $count: "n" }],
+      as: "e"
+    }
+  },
+  {
+    $project: {
+      _id: 0,
+      subject_code: 1,
+      enrolments: { $ifNull: [{ $first: "$e.n" }, 0] },
+      staff: 1,
+      criteria: 1
+    }
+  }
+])

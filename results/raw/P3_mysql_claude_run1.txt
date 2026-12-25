@@ -1,0 +1,17 @@
+SELECT
+    s.student_id,
+    s.full_name AS student_name,
+    sub.subject_code,
+    sub.subject_name,
+    ss.term,
+    ss.year AS academic_year
+FROM student_subject AS ss
+INNER JOIN student AS s
+    ON s.id = ss.student_id
+INNER JOIN subject AS sub
+    ON sub.subject_id = ss.subject_id
+ORDER BY
+    s.student_id,
+    ss.year,
+    ss.term,
+    sub.subject_code;

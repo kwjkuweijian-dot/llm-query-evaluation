@@ -1,0 +1,14 @@
+db.student_subject.aggregate([
+  { $lookup: {
+      from: "student_mark",
+      localField: "_id",
+      foreignField: "student_subject_id",
+      pipeline: [
+        { $limit: 1 },
+        { $project: { _id: 0, student_subject_id: 1 } }
+      ],
+      as: "sm"
+  } },
+  { $match: { sm: { $size: 0 } } },
+  { $project: { _id: 0, student_subject_id: "$_id", student_id: "$student_id", subject_id: "$subject_id" } }
+])

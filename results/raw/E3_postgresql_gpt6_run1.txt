@@ -1,0 +1,8 @@
+SELECT s.subject_code,
+       COUNT(*) FILTER (WHERE e.status = 'Active') AS active,
+       COUNT(*) FILTER (WHERE e.status = 'Completed') AS completed,
+       COUNT(*) FILTER (WHERE e.status = 'Dropped') AS dropped,
+       COUNT(*) FILTER (WHERE e.status = 'Failed') AS failed
+FROM subject s
+LEFT JOIN student_subject e ON e.subject_id = s.subject_id
+GROUP BY s.subject_id;

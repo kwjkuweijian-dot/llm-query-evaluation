@@ -1,0 +1,15 @@
+```javascript
+db.subject.aggregate([
+  { $unwind: "$coursework" },
+  {
+    $project: {
+      _id: 0,
+      subject_name: 1,
+      coursework_name: "$coursework.coursework_name",
+      total_assessments: { $size: "$coursework.assessments" }
+    }
+  },
+  { $match: { total_assessments: { $gt: 1 } } },
+  { $sort: { subject_name: 1, coursework_name: 1 } }
+])
+```

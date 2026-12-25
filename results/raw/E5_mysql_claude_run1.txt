@@ -1,0 +1,9 @@
+WITH totals AS (
+  SELECT sm.student_subject_id, SUM(sm.mark) AS total
+  FROM student_mark sm
+  GROUP BY sm.student_subject_id
+)
+SELECT ss.subject_id, t.student_subject_id, t.total,
+       RANK() OVER (PARTITION BY ss.subject_id ORDER BY t.total DESC) AS position
+FROM totals t
+JOIN student_subject ss ON ss.student_subject_id = t.student_subject_id;

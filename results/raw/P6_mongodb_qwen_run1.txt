@@ -1,0 +1,9 @@
+```javascript
+db.subject.aggregate([
+  { $unwind: "$coursework" },
+  { $addFields: { assessmentCount: { $size: "$coursework.assessments" } } },
+  { $match: { assessmentCount: { $gt: 1} } },
+  { $project: { _id: 0, subject_name: 1, "coursework.coursework_name": 1, assessmentCount: 1 } },
+  { $sort: { subject_name: 1, "coursework.coursework_name": 1 } }
+])
+```

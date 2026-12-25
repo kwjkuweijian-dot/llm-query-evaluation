@@ -1,0 +1,8 @@
+```javascript
+db.student_subject.aggregate([
+  { $lookup: { from: "student_mark", localField: "_id", foreignField: "student_subject_id", as: "sm" } },
+  { $addFields: { hasMarks: { $cond: [{ $ifNull: ["$sm", false] }, 1,0] } } },
+  { $match: { hasMarks: 0 } },
+  { $project: { _id: 0, student_subject_id: "$_id", student_id: 1, subject_id: 1 } }
+])
+```

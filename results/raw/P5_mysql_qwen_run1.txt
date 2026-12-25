@@ -1,0 +1,19 @@
+```sql
+SELECT 
+    s.subject_name,
+    cw.coursework_name,
+    c.clo_code,
+    COUNT(cc.criteria_id) AS total_criteria
+FROM 
+    clo c
+JOIN 
+    coursework cw ON c.coursework_id = cw.coursework_id
+JOIN 
+    subject s ON cw.subject_id = s.subject_id
+JOIN 
+    clo_criteria cc ON c.clo_id = cc.clo_id
+GROUP BY 
+    s.subject_name, cw.coursework_name, c.clo_code
+HAVING 
+    total_criteria >= 2;
+```

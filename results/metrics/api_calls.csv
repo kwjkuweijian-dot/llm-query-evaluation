@@ -3,3 +3,147 @@ time_utc,folder,question,database,model,run,model_used,provider,input_tokens,out
 2026-12-25T00:59:14+00:00,test,E5,mysql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2321,102,12,0.027284,2.9,stop,gen-1798160350-w0EqqfI4xRuYl3ajjxFq
 2026-12-25T01:05:24+00:00,test,E5,mysql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2264,125,0,0.00161924,4.3,stop,gen-1798160718-0GlYExTEaJb2t65iWOhF
 2026-12-25T01:15:03+00:00,test,E5,mysql,gemini,1,google/gemini-4-hydrogen,Google,2671,1672,1571,0.0165465,12.4,stop,gen-1798161290-X2vVVb6pJGQtKgaX0Nv5
+2026-12-25T02:05:22+00:00,raw,P1,mysql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5187,87,47,0.022488,2.5,stop,gen-1798164319-VTzXuFfchDw0AbKuTbLK
+2026-12-25T02:05:25+00:00,raw,P1,mysql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2230,29,10,0.023454,2.3,stop,gen-1798164321-8ffaUa61TbNOba53k0BO
+2026-12-25T02:05:29+00:00,raw,P1,mysql,gemini,1,google/gemini-4-hydrogen,Google,2545,362,345,0.0065325,3.9,stop,gen-1798164324-Nl64Pnbyo5iKbKMGXBu0
+2026-12-25T02:05:30+00:00,raw,P1,mysql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2173,17,0,0.00145118,1.3,stop,gen-1798164327-ENlp4Gfy7KE7T1wA5HHJ
+2026-12-25T02:05:32+00:00,raw,P1,postgresql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5077,34,0,0.020988,2.0,stop,gen-1798164329-j6T7NvdT0S3kQ7c5TT5C
+2026-12-25T02:05:35+00:00,raw,P1,postgresql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2163,17,0,0.022304,2.8,stop,gen-1798164331-SM1LOooB7W4mFhCLiIWp
+2026-12-25T02:05:42+00:00,raw,P1,postgresql,gemini,1,google/gemini-4-hydrogen,Google,2536,409,392,0.0068715,6.8,stop,gen-1798164334-o2kwF5MmGbOknPaVmuAD
+2026-12-25T02:05:43+00:00,raw,P1,postgresql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2139,17,0,0.00142874,1.5,stop,gen-1798164340-91l6bcAVcIFnXwsLwZ6S
+2026-12-25T02:05:45+00:00,raw,P1,mongodb,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,2560,53,0,0.0113,1.8,stop,gen-1798164342-AIZD0yqr7hfGevoZn3UK
+2026-12-25T02:05:47+00:00,raw,P1,mongodb,gpt6,1,openai/gpt-6.3-astra,OpenAI,1641,33,0,0.017724,1.8,stop,gen-1798164344-5kpeH1us5RVERTQaLobJ
+2026-12-25T02:05:50+00:00,raw,P1,mongodb,gemini,1,google/gemini-4-hydrogen,Google,1969,448,413,0.0063135,3.8,stop,gen-1798164345-Xjg83FnbjDn5PqskwJUp
+2026-12-25T02:05:52+00:00,raw,P1,mongodb,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,1660,34,0,0.0011296,1.8,stop,gen-1798164349-iQ4sIZ0kYvnhmuzqrLgF
+2026-12-25T02:05:55+00:00,raw,P2,mysql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5224,69,0,0.022276,2.3,stop,gen-1798164351-JsXsEkck7FOPzppABMPJ
+2026-12-25T02:05:56+00:00,raw,P2,mysql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2248,33,0,0.023794,1.9,stop,gen-1798164353-38vutkW5Fgue3iwXtSzZ
+2026-12-25T02:06:00+00:00,raw,P2,mysql,gemini,1,google/gemini-4-hydrogen,Google,2564,304,267,0.006126,3.1,stop,gen-1798164355-Hahm6aS5DmqxJmY5861E
+2026-12-25T02:06:01+00:00,raw,P2,mysql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2192,35,0,0.00148172,1.7,stop,gen-1798164358-Pvo1Q0B3HURhRTw89QAL
+2026-12-25T02:06:03+00:00,raw,P2,postgresql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5114,61,0,0.021676,1.9,stop,gen-1798164360-xVhw8RCw8giJGiY6AeI4
+2026-12-25T02:06:05+00:00,raw,P2,postgresql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2181,33,0,0.023124,1.7,stop,gen-1798164362-RhJNXxeKqWjpjyyyvlTh
+2026-12-25T02:06:08+00:00,raw,P2,postgresql,gemini,1,google/gemini-4-hydrogen,Google,2555,284,247,0.0059625,3.0,stop,gen-1798164364-qegTLVXVAl5T0kiD8gls
+2026-12-25T02:06:10+00:00,raw,P2,postgresql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2158,35,0,0.00145928,2.5,stop,gen-1798164367-MUr7Lo9fCbbg5aW7fMAW
+2026-12-25T02:06:12+00:00,raw,P2,mongodb,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,2597,113,0,0.012648,2.0,stop,gen-1798164369-LT1LYXKUE2yykjRU41Od
+2026-12-25T02:06:15+00:00,raw,P2,mongodb,gpt6,1,openai/gpt-6.3-astra,OpenAI,1659,65,0,0.019184,2.7,stop,gen-1798164371-ZFEHgS5ZWDO3xivnMsmI
+2026-12-25T02:06:22+00:00,raw,P2,mongodb,gemini,1,google/gemini-4-hydrogen,Google,1988,799,730,0.0089745,6.6,stop,gen-1798164374-hUiAq9uC7H3BJGPl5vIV
+2026-12-25T02:06:23+00:00,raw,P2,mongodb,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,1679,54,0,0.00116214,1.5,stop,gen-1798164381-zx8eyBmVt9oPuxvoMmBX
+2026-12-25T02:06:26+00:00,raw,P3,mysql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5192,176,0,0.024288,2.5,stop,gen-1798164382-pSSniqRiLbFMVwJp7asM
+2026-12-25T02:06:28+00:00,raw,P3,mysql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2235,71,0,0.025184,2.5,stop,gen-1798164385-g9sAi3KIL2bRPSVTRSJh
+2026-12-25T02:06:32+00:00,raw,P3,mysql,gemini,1,google/gemini-4-hydrogen,Google,2549,642,552,0.0086385,4.0,stop,gen-1798164387-zeMAS7U4dmy5mucfOvgL
+2026-12-25T02:06:35+00:00,raw,P3,mysql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2178,69,0,0.00150648,2.6,stop,gen-1798164391-w5S8NnEWcAt2ToVdi6Jc
+2026-12-25T02:06:38+00:00,raw,P3,postgresql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5082,152,0,0.023368,3.1,stop,gen-1798164394-roysjPjjD5sscK0igxKW
+2026-12-25T02:06:41+00:00,raw,P3,postgresql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2168,71,0,0.024514,2.7,stop,gen-1798164397-ywlIh2f8Rv8dGuZC1f5x
+2026-12-25T02:06:45+00:00,raw,P3,postgresql,gemini,1,google/gemini-4-hydrogen,Google,2540,629,547,0.0085275,4.4,stop,gen-1798164399-ShmHSgPnJlC9JxKx6hM7
+2026-12-25T02:06:48+00:00,raw,P3,postgresql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2144,74,0,0.00148904,2.7,stop,gen-1798164404-4SBwiu95vGwoLA9d4N0Z
+2026-12-25T02:06:51+00:00,raw,P3,mongodb,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,2565,216,0,0.01458,3.0,stop,gen-1798164407-1ZUfhaA55BxZkEQ1ocBg
+2026-12-25T02:06:54+00:00,raw,P3,mongodb,gpt6,1,openai/gpt-6.3-astra,OpenAI,1646,173,0,0.023374,3.4,stop,gen-1798164410-nz8esNRoqPjOVHbJzPMz
+2026-12-25T02:07:00+00:00,raw,P3,mongodb,gemini,1,google/gemini-4-hydrogen,Google,1973,876,663,0.0095295,5.4,stop,gen-1798164413-p5AZu2bVwgVbcwlrZPOz
+2026-12-25T02:07:04+00:00,raw,P3,mongodb,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,1665,178,0,0.0012769,4.6,stop,gen-1798164418-53eBEzze4BPzWAXFAXRV
+2026-12-25T02:07:07+00:00,raw,P4,mysql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5215,157,0,0.024,2.6,stop,gen-1798164423-8UhUozWZYadOwONiN504
+2026-12-25T02:07:09+00:00,raw,P4,mysql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2248,71,0,0.025314,2.2,stop,gen-1798164426-Kb421Af1C3QbZ2K7QKYi
+2026-12-25T02:07:14+00:00,raw,P4,mysql,gemini,1,google/gemini-4-hydrogen,Google,2564,663,569,0.0088185,5.3,stop,gen-1798164428-pq3pVASEn3GQy1B2j12z
+2026-12-25T02:07:16+00:00,raw,P4,mysql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2191,80,0,0.00152606,2.3,stop,gen-1798164433-AskYkSkCLmn6KaNIunDt
+2026-12-25T02:07:19+00:00,raw,P4,postgresql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5105,138,0,0.02318,2.7,stop,gen-1798164435-kXDFdZo7eJGFRC0R3RXC
+2026-12-25T02:07:22+00:00,raw,P4,postgresql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2181,78,0,0.024924,2.5,stop,gen-1798164438-nj3R6Q2p95E23hybgO4N
+2026-12-25T02:07:26+00:00,raw,P4,postgresql,gemini,1,google/gemini-4-hydrogen,Google,2555,661,567,0.00879,4.7,stop,gen-1798164440-XSKNng87eENaXs4IWuh3
+2026-12-25T02:07:29+00:00,raw,P4,postgresql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2157,80,0,0.00150362,2.6,stop,gen-1798164445-UbqqzZFK5cY1Z6HFHjti
+2026-12-25T02:07:32+00:00,raw,P4,mongodb,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,2588,191,0,0.014172,3.0,stop,gen-1798164448-LMT2LQ6TuwHTw5jABCno
+2026-12-25T02:07:35+00:00,raw,P4,mongodb,gpt6,1,openai/gpt-6.3-astra,OpenAI,1659,148,0,0.022504,3.2,stop,gen-1798164451-dj3IcA2fBsrR2Fbzaktm
+2026-12-25T02:07:40+00:00,raw,P4,mongodb,gemini,1,google/gemini-4-hydrogen,Google,1988,1013,855,0.0105795,4.8,stop,gen-1798164454-A6HYvX8rRP0YuMxyj57i
+2026-12-25T02:07:44+00:00,raw,P4,mongodb,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,1678,130,0,0.00123748,3.7,stop,gen-1798164459-PBbCBtgGiSkhCOyVpLJt
+2026-12-25T02:07:47+00:00,raw,P5,mysql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5213,269,0,0.026232,3.5,stop,gen-1798164462-kXbgIVC4NP5qI65O6nE8
+2026-12-25T02:07:50+00:00,raw,P5,mysql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2245,125,0,0.027444,2.9,stop,gen-1798164466-xrTUiw8UjEf2IbaYPnVa
+2026-12-25T02:07:55+00:00,raw,P5,mysql,gemini,1,google/gemini-4-hydrogen,Google,2560,861,718,0.0102975,5.2,stop,gen-1798164469-LKW6m41IrD8wcxBZKmBf
+2026-12-25T02:07:58+00:00,raw,P5,mysql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2191,115,0,0.00156106,3.2,stop,gen-1798164474-23f7p2GJXpoywcCO3MQd
+2026-12-25T02:08:02+00:00,raw,P5,postgresql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5103,269,0,0.025792,3.2,stop,gen-1798164477-5XAM85KaHYRSIAbwmIdZ
+2026-12-25T02:08:05+00:00,raw,P5,postgresql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2178,116,0,0.026414,3.2,stop,gen-1798164481-rhpLpCDAq6xjkCyfXoka
+2026-12-25T02:08:11+00:00,raw,P5,postgresql,gemini,1,google/gemini-4-hydrogen,Google,2551,1097,933,0.012054,6.0,stop,gen-1798164484-hFbA2rqE8F3bsbypSYr4
+2026-12-25T02:08:14+00:00,raw,P5,postgresql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2157,101,0,0.00152462,3.0,stop,gen-1798164490-095UpNuFgb2I0aoBuvyb
+2026-12-25T02:08:17+00:00,raw,P5,mongodb,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,2586,216,0,0.014664,3.2,stop,gen-1798164493-ZMwzIY6Y7sHSYr3sN1uT
+2026-12-25T02:08:20+00:00,raw,P5,mongodb,gpt6,1,openai/gpt-6.3-astra,OpenAI,1656,119,0,0.021314,2.7,stop,gen-1798164496-w54jfBTaPpiTfR8CENLZ
+2026-12-25T02:08:27+00:00,raw,P5,mongodb,gemini,1,google/gemini-4-hydrogen,Google,1984,973,830,0.0102735,6.7,stop,gen-1798164499-RfmzjWRFwCZKAEHVZevj
+2026-12-25T02:08:31+00:00,raw,P5,mongodb,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,1678,183,0,0.00129048,4.5,stop,gen-1798164505-Zd4eAwVwGTqGumbCki2n
+2026-12-25T02:08:34+00:00,raw,P6,mysql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5215,204,0,0.02494,2.8,stop,gen-1798164510-3ZH4Kfmq1RMQJlAndevy
+2026-12-25T02:08:37+00:00,raw,P6,mysql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2247,112,0,0.026944,3.1,stop,gen-1798164513-xK0209xTo24WgIKIK5zh
+2026-12-25T02:08:42+00:00,raw,P6,mysql,gemini,1,google/gemini-4-hydrogen,Google,2563,655,529,0.008757,5.0,stop,gen-1798164516-ufGqPbcBQAF9Nht4uGDf
+2026-12-25T02:08:45+00:00,raw,P6,mysql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2190,115,0,0.0015604,3.5,stop,gen-1798164521-QkdWeSxrVfvDw37P7hXE
+2026-12-25T02:08:48+00:00,raw,P6,postgresql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5105,202,0,0.02446,2.6,stop,gen-1798164524-iSi3XJQFusAgDkUwU5pH
+2026-12-25T02:08:51+00:00,raw,P6,postgresql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2180,110,0,0.026194,2.9,stop,gen-1798164527-LFK6Rex766GO8J1rkhvZ
+2026-12-25T02:08:55+00:00,raw,P6,postgresql,gemini,1,google/gemini-4-hydrogen,Google,2554,711,580,0.0091635,4.5,stop,gen-1798164530-GphaNf8697KFk7sL7Qkp
+2026-12-25T02:08:59+00:00,raw,P6,postgresql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2156,111,0,0.00153396,3.3,stop,gen-1798164534-TiHsaExHdH8K6FBtfBrD
+2026-12-25T02:09:01+00:00,raw,P6,mongodb,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,2588,152,0,0.013392,2.8,stop,gen-1798164538-7PD5tNUVr6SSHflSM1AP
+2026-12-25T02:09:04+00:00,raw,P6,mongodb,gpt6,1,openai/gpt-6.3-astra,OpenAI,1658,113,0,0.021094,3.0,stop,gen-1798164540-BNs23mS5ctoCH1w17XfI
+2026-12-25T02:09:09+00:00,raw,P6,mongodb,gemini,1,google/gemini-4-hydrogen,Google,1987,874,742,0.0095355,4.7,stop,gen-1798164543-J5ckyokL5YL2dSLK7L8P
+2026-12-25T02:09:12+00:00,raw,P6,mongodb,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,1677,122,0,0.00122882,3.3,stop,gen-1798164548-Ygac4rlJTPwtjEXvnrmH
+2026-12-25T02:09:15+00:00,raw,E1,mysql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5280,145,0,0.02402,2.7,stop,gen-1798164551-N74jG1ctjji1bG1sv0mI
+2026-12-25T02:09:18+00:00,raw,E1,mysql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2266,86,8,0.026094,2.8,stop,gen-1798164554-AWm8gqbJKFjyMaeWAKXW
+2026-12-25T02:09:28+00:00,raw,E1,mysql,gemini,1,google/gemini-4-hydrogen,Google,2600,1999,1908,0.0188925,10.2,stop,gen-1798164557-OdnMcu5L2UKFdomw8CMF
+2026-12-25T02:09:31+00:00,raw,E1,mysql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2209,74,0,0.00153194,2.6,stop,gen-1798164567-Cc995YaSUTnX8zSO9ncd
+2026-12-25T02:09:34+00:00,raw,E1,postgresql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5170,152,0,0.02372,3.0,stop,gen-1798164569-YYvcdxlITK5K5WjJ4100
+2026-12-25T02:09:36+00:00,raw,E1,postgresql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2199,71,0,0.024824,2.5,stop,gen-1798164573-RxoAGusY5HdZcHFi46iI
+2026-12-25T02:09:47+00:00,raw,E1,postgresql,gemini,1,google/gemini-4-hydrogen,Google,2591,2080,1983,0.0194865,11.2,stop,gen-1798164575-RA9NokJsEJyoO7JzUXuq
+2026-12-25T02:09:50+00:00,raw,E1,postgresql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2175,75,0,0.0015105,2.8,stop,gen-1798164586-qiEhZQO8yeQSbTb0cwDT
+2026-12-25T02:10:01+00:00,raw,E1,mongodb,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,2753,819,626,0.027392,10.9,stop,gen-1798164589-7MQHW6MiYYRr9louNmiR
+2026-12-25T02:10:06+00:00,raw,E1,mongodb,gpt6,1,openai/gpt-6.3-astra,OpenAI,1770,168,32,0.024414,4.5,stop,gen-1798164600-Jbid7Gr9CFYnvAGgJoDA
+2026-12-25T02:10:24+00:00,raw,E1,mongodb,gemini,1,google/gemini-4-hydrogen,Google,2122,3042,2912,0.025998,18.0,stop,gen-1798164604-dnj4NUzHwgmF8p5YE3vl
+2026-12-25T02:10:28+00:00,raw,E1,mongodb,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,1789,160,0,0.00134074,4.3,stop,gen-1798164622-EsSEEpgvwJGoGVGEf04B
+2026-12-25T02:10:30+00:00,raw,E2,mysql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5229,78,0,0.022476,2.2,stop,gen-1798164627-hNWUbAf1daA5sKRqd0iv
+2026-12-25T02:10:32+00:00,raw,E2,mysql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2249,60,0,0.024884,2.1,stop,gen-1798164629-JZytZj8BN2lRGZqCC07p
+2026-12-25T02:10:37+00:00,raw,E2,mysql,gemini,1,google/gemini-4-hydrogen,Google,2574,828,752,0.010071,4.6,stop,gen-1798164631-ut6WFTo93An28pXzoUJy
+2026-12-25T02:10:39+00:00,raw,E2,mysql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2196,69,0,0.00151836,2.2,stop,gen-1798164635-cOB0F85R110vZ5Rx01g7
+2026-12-25T02:10:42+00:00,raw,E2,postgresql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5119,94,0,0.022356,2.7,stop,gen-1798164638-1eB6OPItFZ2pNfI9we7v
+2026-12-25T02:10:44+00:00,raw,E2,postgresql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2182,59,0,0.024174,2.1,stop,gen-1798164640-epVQ1kxzieIiQh98zLkY
+2026-12-25T02:10:48+00:00,raw,E2,postgresql,gemini,1,google/gemini-4-hydrogen,Google,2565,770,697,0.0096225,4.5,stop,gen-1798164642-9YVpLWq2R1gkalRhwJwM
+2026-12-25T02:10:51+00:00,raw,E2,postgresql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2162,69,0,0.00149592,2.6,stop,gen-1798164647-uQ1lZdQb5A5HoMlNo19P
+2026-12-25T02:10:53+00:00,raw,E2,mongodb,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,2674,131,0,0.013316,2.5,stop,gen-1798164650-KXEcc6yW0Q60oJuopUQp
+2026-12-25T02:10:56+00:00,raw,E2,mongodb,gpt6,1,openai/gpt-6.3-astra,OpenAI,1721,103,0,0.021324,2.8,stop,gen-1798164652-19d79HIwe6Io5FRNRr08
+2026-12-25T02:11:13+00:00,raw,E2,mongodb,gemini,1,google/gemini-4-hydrogen,Google,2062,1396,1264,0.013563,16.9,stop,gen-1798164655-inTnnzajspgrcs0W8USx
+2026-12-25T02:11:16+00:00,raw,E2,mongodb,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,1744,115,0,0.00126604,3.2,stop,gen-1798164672-mP5JuBPrMf9b0DW2fDFk
+2026-12-25T02:11:20+00:00,raw,E3,mysql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5423,309,0,0.027872,3.6,stop,gen-1798164675-8OzXTe50z5OXHwbnc4QV
+2026-12-25T02:11:22+00:00,raw,E3,mysql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2340,113,0,0.027914,2.6,stop,gen-1798164679-AomSTxiR81v9L4yxuznO
+2026-12-25T02:11:38+00:00,raw,E3,mysql,gemini,1,google/gemini-4-hydrogen,Google,2686,2393,2197,0.0219765,15.8,stop,gen-1798164681-GNeKhmGdc1hN3x3jfdiX
+2026-12-25T02:11:44+00:00,raw,E3,mysql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2284,123,0,0.00163044,5.4,stop,gen-1798164698-5tgUYOmM4uWRpeZUgwLT
+2026-12-25T02:11:47+00:00,raw,E3,postgresql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5313,293,0,0.027112,3.6,stop,gen-1798164702-7jdqqd7qBTQPtC4bJUo9
+2026-12-25T02:11:50+00:00,raw,E3,postgresql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2273,93,0,0.026444,2.6,stop,gen-1798164706-occlDH6jTnE36GzrbW9N
+2026-12-25T02:12:00+00:00,raw,E3,postgresql,gemini,1,google/gemini-4-hydrogen,Google,2677,1611,1435,0.016098,10.1,stop,gen-1798164709-v77NwrodbxNcaWV9eUDE
+2026-12-25T02:12:04+00:00,raw,E3,postgresql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2250,123,0,0.001608,3.8,stop,gen-1798164719-gUReTicD29OxquImDBAJ
+2026-12-25T02:12:13+00:00,raw,E3,mongodb,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,2912,961,523,0.030868,9.5,stop,gen-1798164723-VOvg7lAApGczKzOBktUH
+2026-12-25T02:12:18+00:00,raw,E3,mongodb,gpt6,1,openai/gpt-6.3-astra,OpenAI,1892,305,0,0.031114,4.8,stop,gen-1798164732-3pePmrTsY4nbLLTKhx3r
+2026-12-25T02:12:37+00:00,raw,E3,mongodb,gemini,1,google/gemini-4-hydrogen,Google,2238,3149,2794,0.0269745,18.7,stop,gen-1798164737-CuS1v5PbEk0dcke8ryZD
+2026-12-25T02:12:44+00:00,raw,E3,mongodb,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,1912,264,0,0.00152592,7.1,stop,gen-1798164756-naowdMwPJ6IEmc7ilyNM
+2026-12-25T02:12:49+00:00,raw,E4,mysql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5418,197,0,0.025612,5.4,stop,gen-1798164765-SvDHXBn3dMlkiyQs8sVn
+2026-12-25T02:12:52+00:00,raw,E4,mysql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2338,103,0,0.027494,3.0,stop,gen-1798164768-2rnl7m2V28EJ8rrlRVV1
+2026-12-25T02:13:05+00:00,raw,E4,mysql,gemini,1,google/gemini-4-hydrogen,Google,2683,2602,2390,0.0235395,12.9,stop,gen-1798164771-QEdfkM9xMVt5HLEy5l92
+2026-12-25T02:13:09+00:00,raw,E4,mysql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2281,141,0,0.00164646,4.1,stop,gen-1798164784-ESyvh9AtUhXp5nPsYjOY
+2026-12-25T02:13:13+00:00,raw,E4,postgresql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5308,341,0,0.028052,4.0,stop,gen-1798164788-W9JGe3IX9J3GQN8Fe9l0
+2026-12-25T02:13:17+00:00,raw,E4,postgresql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2271,178,0,0.029824,3.4,stop,gen-1798164792-s7PlTrVkScXvZe8mQdzl
+2026-12-25T02:13:35+00:00,raw,E4,postgresql,gemini,1,google/gemini-4-hydrogen,Google,2674,2808,2599,0.025071,18.7,stop,gen-1798164796-Ugfbm4MgjvwtSN6xTESU
+2026-12-25T02:13:38+00:00,raw,E4,postgresql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2247,119,0,0.00160202,3.0,stop,gen-1798164814-a9ObJBdGkTbp2yywf2PO
+2026-12-25T02:13:51+00:00,raw,E4,mongodb,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,2938,1108,866,0.033912,12.3,stop,gen-1798164817-a73PKn3AVOC59gbRz77Z
+2026-12-25T02:13:55+00:00,raw,E4,mongodb,gpt6,1,openai/gpt-6.3-astra,OpenAI,1892,209,20,0.027274,4.3,stop,gen-1798164830-W10GAFfQSgYATTpYFyEc
+2026-12-25T02:14:14+00:00,raw,E4,mongodb,gemini,1,google/gemini-4-hydrogen,Google,2241,3829,3578,0.032079,19.2,stop,gen-1798164834-JXWjFvfUhvVt9zuOGSgL
+2026-12-25T02:14:20+00:00,raw,E4,mongodb,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,1908,195,0,0.00145428,5.3,stop,gen-1798164853-7Y8xD4cQT6yx575oQRqK
+2026-12-25T02:14:22+00:00,raw,E5,mysql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5378,174,0,0.024992,2.6,stop,gen-1798164858-3HZET0FPdJnfdsJqI1Dx
+2026-12-25T02:14:25+00:00,raw,E5,mysql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2321,82,0,0.026484,2.3,stop,gen-1798164861-FpQHGEtxTEcdfnYArorx
+2026-12-25T02:14:43+00:00,raw,E5,mysql,gemini,1,google/gemini-4-hydrogen,Google,2671,2794,2689,0.0249615,18.6,stop,gen-1798164863-ghpxMWjAeRThTOy2FpFV
+2026-12-25T02:14:46+00:00,raw,E5,mysql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2264,108,0,0.00160224,3.0,stop,gen-1798164882-S0saG5fEPPTGB8SX6IlQ
+2026-12-25T02:14:50+00:00,raw,E5,postgresql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5268,175,0,0.024572,3.8,stop,gen-1798164885-RuNqmZqWvxm1YogiFQyB
+2026-12-25T02:14:53+00:00,raw,E5,postgresql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2254,93,0,0.026254,3.3,stop,gen-1798164889-yoacKsooLoivTTgUbwFH
+2026-12-25T02:15:05+00:00,raw,E5,postgresql,gemini,1,google/gemini-4-hydrogen,Google,2662,1929,1824,0.0184605,12.1,stop,gen-1798164892-7SxQtnGpJrRDs0LFVC2V
+2026-12-25T02:15:09+00:00,raw,E5,postgresql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2230,101,0,0.0015728,3.2,stop,gen-1798164904-XwiGkphazoh621zymJ0L
+2026-12-25T02:15:22+00:00,raw,E5,mongodb,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,2858,1120,889,0.033832,13.6,stop,gen-1798164907-KIdxNiUoZjvCAnMAkh3w
+2026-12-25T02:15:26+00:00,raw,E5,mongodb,gpt6,1,openai/gpt-6.3-astra,OpenAI,1860,164,0,0.025154,3.4,stop,gen-1798164921-Tvx053yiT8acmchMIdLR
+2026-12-25T02:15:42+00:00,raw,E5,mongodb,gemini,1,google/gemini-4-hydrogen,Google,2214,3340,3170,0.028371,16.9,stop,gen-1798164924-qH4BjLE23oEQNQnkAZ7H
+2026-12-25T02:15:49+00:00,raw,E5,mongodb,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,1877,229,0,0.00146782,6.1,stop,gen-1798164941-gTHZqi2fqVX3L23NLdQc
+2026-12-25T02:15:51+00:00,raw,E6,mysql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5307,100,0,0.023228,2.7,stop,gen-1798164947-4D1JdPEAA7Yyte413tNz
+2026-12-25T02:15:53+00:00,raw,E6,mysql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2282,53,0,0.024934,1.8,stop,gen-1798164950-y4J81TXaDtpBgvmM4EaW
+2026-12-25T02:16:04+00:00,raw,E6,mysql,gemini,1,google/gemini-4-hydrogen,Google,2623,1404,1335,0.0144645,10.4,stop,gen-1798164952-REXun3Iwru7qEmONFTaj
+2026-12-25T02:16:05+00:00,raw,E6,mysql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2225,52,0,0.0015205,1.9,stop,gen-1798164962-Ry7s9I8SrtRPU6gxTWhE
+2026-12-25T02:16:09+00:00,raw,E6,postgresql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5197,100,0,0.022788,3.1,stop,gen-1798164964-DdJbVk4rA17VeoWe90D8
+2026-12-25T02:16:11+00:00,raw,E6,postgresql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2215,51,0,0.024184,2.2,stop,gen-1798164967-UavSyFdivBKse4vvCi9f
+2026-12-25T02:16:19+00:00,raw,E6,postgresql,gemini,1,google/gemini-4-hydrogen,Google,2614,1255,1191,0.0133335,8.6,stop,gen-1798164970-KMRT8zwIz86eeQ8tgkss
+2026-12-25T02:16:22+00:00,raw,E6,postgresql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2191,52,0,0.00149806,2.5,stop,gen-1798164979-rMgckt5t70tSGYipLrZZ
+2026-12-25T02:16:31+00:00,raw,E6,mongodb,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,2817,739,551,0.026048,8.7,stop,gen-1798164981-0ZvJwYMk4r0m15ffEomJ
+2026-12-25T02:16:34+00:00,raw,E6,mongodb,gpt6,1,openai/gpt-6.3-astra,OpenAI,1816,147,0,0.024034,3.4,stop,gen-1798164989-PuNe2DJl0WDF0TLuPpzb
+2026-12-25T02:16:48+00:00,raw,E6,mongodb,gemini,1,google/gemini-4-hydrogen,Google,2172,2440,2267,0.021558,14.4,stop,gen-1798164993-8WQs8blrcQwo5fMyQxEI
+2026-12-25T02:16:52+00:00,raw,E6,mongodb,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,1835,125,0,0.0013361,3.8,stop,gen-1798165007-H1ePu5Ag6XwsNPMCtmCu

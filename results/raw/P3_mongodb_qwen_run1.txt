@@ -1,0 +1,35 @@
+```javascript
+db.student_subject.aggregate([
+  {
+    $lookup: {
+      from: "student",
+      localField: "student_id",
+      foreignField: "_id",
+      as: "student_info"
+    }
+  },
+  {
+    $unwind: "$student_info"
+  },
+  {
+    $lookup: {
+      from: "subject",
+      localField: "subject_id",
+      foreignField: "_id",
+      as: "subject_info"
+    }
+  },
+  {
+    $unwind: "$subject_info"
+  },
+  {
+    $project: {
+      student_id: "$student_info.student_id",
+      student_name: "$student_info.full_name",
+      subject_code: "$subject_info.subject_code",
+      subject_name: "$subject_info.subject_name",
+      term: 1,
+      year: 1   }
+  }
+])
+```

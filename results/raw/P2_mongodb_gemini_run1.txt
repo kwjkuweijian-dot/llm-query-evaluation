@@ -1,0 +1,6 @@
+```javascript
+db.grade_schema.find(
+  { min_mark: { $gte: 50 } },
+  { _id: 1, min_mark: 1, max_mark: 1, pointer: 1 }
+).sort({ min_mark: -1 });
+```

@@ -1,0 +1,15 @@
+db.student_subject.aggregate([
+  { $lookup: { from: "student", localField: "student_id", foreignField: "_id", as: "st" } },
+  { $unwind: "$st" },
+  { $lookup: { from: "subject", localField: "subject_id", foreignField: "_id", as: "sub" } },
+  { $unwind: "$sub" },
+  { $project: {
+      _id: 0,
+      student_id: "$st.student_id",
+      full_name: "$st.full_name",
+      subject_code: "$sub.subject_code",
+      subject_name: "$sub.subject_name",
+      term: 1,
+      year: 1
+  } }
+])

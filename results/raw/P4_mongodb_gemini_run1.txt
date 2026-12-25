@@ -1,0 +1,26 @@
+```javascript
+db.subject.aggregate([
+  {
+    $lookup: {
+      from: "student_subject",
+      localField: "_id",
+      foreignField: "subject_id",
+      as: "enrolments"
+    }
+  },
+  {
+    $project: {
+      _id: 0,
+      subject_code: 1,
+      subject_name: 1,
+      total_enrolments: { $size: "$enrolments" }
+    }
+  },
+  {
+    $sort: {
+      total_enrolments: -1,
+      subject_code: 1
+    }
+  }
+]);
+```
