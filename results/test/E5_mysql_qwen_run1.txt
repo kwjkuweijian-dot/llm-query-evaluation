@@ -1,0 +1,15 @@
+```sql
+WITH totals AS (
+  SELECT ss.subject_id, ss.student_subject_id, SUM(sm.mark) AS total
+  FROM student_subject ss 
+  JOIN student_mark sm ON sm.student_subject_id = ss.student_subject_id
+  GROUP BY ss.subject_id, ss.student_subject_id
+),
+ranked_totals AS (
+  SELECT t.subject_id, t.student_subject_id, t.total,
+         DENSE_RANK() OVER (PARTITION BY t.subject_id ORDER BY t.total DESC) AS position
+  FROM totals t
+)
+SELECT subject_id, student_subject_id, total, position
+FROM ranked_totals;
+```

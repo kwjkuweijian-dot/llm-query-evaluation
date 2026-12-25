@@ -1,0 +1,5 @@
+time_utc,folder,question,database,model,run,model_used,provider,input_tokens,output_tokens,reasoning_tokens,cost_usd,seconds,finish_reason,generation_id
+2026-12-25T00:59:11+00:00,test,E5,mysql,claude,1,anthropic/claude-opus-5.6,Claude Platform on AWS,5378,175,0,0.025012,3.7,stop,gen-1798160346-J2euzcqCGN33D7nnjdB0
+2026-12-25T00:59:14+00:00,test,E5,mysql,gpt6,1,openai/gpt-6.3-astra,OpenAI,2321,102,12,0.027284,2.9,stop,gen-1798160350-w0EqqfI4xRuYl3ajjxFq
+2026-12-25T01:05:24+00:00,test,E5,mysql,qwen,1,qwen/qwen-2.5-coder-32b-instruct,Cloudflare,2264,125,0,0.00161924,4.3,stop,gen-1798160718-0GlYExTEaJb2t65iWOhF
+2026-12-25T01:15:03+00:00,test,E5,mysql,gemini,1,google/gemini-4-hydrogen,Google,2671,1672,1571,0.0165465,12.4,stop,gen-1798161290-X2vVVb6pJGQtKgaX0Nv5
