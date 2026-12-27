@@ -1,37 +1,13 @@
-db.student.aggregate([
-    {
-        $lookup: {
-            from: "student_subject",
-            localField: "_id",
-            foreignField: "student_id",
-            as: "enrollments"
-        }
-    },
-    { $unwind: "$enrollments" },
-    {
-        $lookup: {
-            from: "subject",
-            localField: "enrollments.subject_id",
-            foreignField: "_id",
-            as: "subject"
-        }
-    },
-    { $unwind: "$subject" },
-    {
-        $project: {
-            _id: 0,
-            student_id: 1,
-            full_name: 1,
-            subject_code: "$subject.subject_code",
-            subject_name: "$subject.subject_name",
-            term: "$enrollments.term",
-            year: "$enrollments.year"
-        }
-    },
-    {
-        $sort: {
-            student_id: 1,
-            subject_code: 1
-        }
-    }
-]);
+db.subject.aggregate([
+  { $lookup: { from: "student_subject", localField: "_id", foreignField: "subject_id",
+      pipeline: [{ $match: { status: "Active" } }], as: "active" } },
+  { $lookup: { from: "student_subject", localField: "_id", foreignField: "subject_id",
+      pipeline: [{ $match: { status: "Completed" } }], as: "completed" } },
+  { $lookup: { from: "student_subject", localField: "_id", foreignField: "subject_id",
+      pipeline: [{ $match: { status: "Dropped" } }], as: "dropped" } },
+  { $lookup: { from: "student_subject", localField: "_id", foreignField: "subject_id",
+      pipeline: [{ $match: { status: "Failed" } }], as: "failed" } },
+  { $project: { _id: 0, subject_code: 1,
+      active: { $size: "$active" }, completed: { $size: "$completed" },
+      dropped: { $size: "$dropped" }, failed: { $size: "$failed" } } }
+])

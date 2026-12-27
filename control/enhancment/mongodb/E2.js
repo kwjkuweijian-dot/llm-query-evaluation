@@ -1,10 +1,4 @@
-db.grade_schema.find(
-    { min_mark: { $gte: 50, $lte: 100 } },
-    {
-        _id: 0,
-        grade_char: "$_id",
-        min_mark: 1,
-        max_mark: 1,
-        pointer: 1
-    }
-).sort({ min_mark: -1 });
+db.audit_log.aggregate([
+  { $match: { $expr: { $eq: [{ $dateToString: { format: "%Y-%m-%d", date: "$timestamp" } }, "2025-03-10"] } } },
+  { $project: { _id: 0, log_id: "$_id", user_id: 1, action_type: 1, timestamp: 1 } }
+])

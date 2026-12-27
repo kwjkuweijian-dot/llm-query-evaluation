@@ -1,12 +1,5 @@
-SELECT sub.subject_name, cw.coursework_name, ca_cnt.total_assessments
-FROM coursework cw
-INNER JOIN subject sub
-  ON cw.subject_id = sub.subject_id
-INNER JOIN (
-  SELECT coursework_id, COUNT(DISTINCT assessment_id) AS total_assessments
-  FROM coursework_assessment
-  GROUP BY coursework_id
-  HAVING COUNT(DISTINCT assessment_id) > 1
-) ca_cnt
-  ON cw.coursework_id = ca_cnt.coursework_id
-ORDER BY sub.subject_name ASC, cw.coursework_name ASC;
+SELECT ss.student_subject_id, ss.student_id, ss.subject_id
+FROM student_subject ss
+LEFT JOIN student_mark sm ON sm.student_subject_id = ss.student_subject_id
+GROUP BY ss.student_subject_id, ss.student_id, ss.subject_id
+HAVING COUNT(sm.student_mark_id) = 0;

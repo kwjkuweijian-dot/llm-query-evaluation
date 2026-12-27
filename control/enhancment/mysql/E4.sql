@@ -1,7 +1,10 @@
-SELECT sub.subject_code, sub.subject_name, COUNT(ss.student_subject_id) AS total_students
-FROM subject sub
-INNER JOIN student_subject ss
-ON ss.subject_id = sub.subject_id
-WHERE ss.student_id IS NOT NULL
-GROUP BY sub.subject_id, sub.subject_code, sub.subject_name
-ORDER BY total_students DESC;
+SELECT s.subject_code,
+       COUNT(DISTINCT e.student_subject_id) AS enrolments,
+       COUNT(DISTINCT st.user_id)           AS staff,
+       COUNT(DISTINCT c.criteria_id)        AS criteria
+FROM subject s
+LEFT JOIN student_subject e ON e.subject_id = s.subject_id
+LEFT JOIN staff_subject st  ON st.subject_id = s.subject_id
+LEFT JOIN assessment a      ON a.subject_id = s.subject_id
+LEFT JOIN criteria c        ON c.assessment_id = a.assessment_id
+GROUP BY s.subject_id, s.subject_code;
